@@ -1,0 +1,41 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SM" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brandPrimary</item>
+        <item name="colorOnPrimary">@color/textPrimary</item>
+        <item name="colorPrimaryContainer">@color/brandAccent</item>
+        <item name="colorSecondary">@color/brandSecondary</item>
+        <item name="android:statusBarColor">@color/surfaceMain</item>
+        <item name="android:navigationBarColor">@color/surfaceMain</item>
+        <item name="colorSurface">@color/surfaceMain</item>
+        <item name="android:colorBackground">@color/surfaceMain</item>
+    </style>
+
+    <style name="Theme.SM" parent="Base.Theme.SM" />
+
+    <style name="Widget.SM.PrimaryAction" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/brandPrimary</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+
+    <style name="Widget.SM.SecondaryAction" parent="Widget.Material3.Button.TextButton">
+        <item name="android:background">@drawable/bg_ios_bottom_action</item>
+        <item name="android:textColor">@color/brandPrimary</item>
+    </style>
+
+    <style name="Widget.SM.SectionCard" parent="">
+        <item name="android:background">@drawable/bg_ios_note_editor</item>
+        <item name="android:padding">18dp</item>
+    </style>
+
+    <style name="SM.SectionTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="SM.SectionSubtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/textSecondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brandPrimary">#0A84FF</color>
+    <color name="brandPrimaryDark">#0066CC</color>
+    <color name="brandSecondary">#30D158</color>
+    <color name="brandAccent">#EAF4FF</color>
+    <color name="heroHighlight">#5E5CE6</color>
+    <color name="surfaceMain">#F2F2F7</color>
+    <color name="surfaceCard">#FFFFFFFF</color>
+    <color name="surfaceMuted">#E9E9EF</color>
+    <color name="surfaceWarm">#FFF6D6</color>
+    <color name="notesYellow">#FFD60A</color>
+    <color name="notesYellowSoft">#FFF7CC</color>
+    <color name="cardStroke">#D9D9E3</color>
+    <color name="textPrimary">#1C1C1E</color>
+    <color name="textSecondary">#6B6B73</color>
+    <color name="textInverseMuted">#7C7C86</color>
+    <color name="bottomNavActive">#1C1C1E</color>
+    <color name="bottomNavInactive">#A3A1A8</color>
+    <color name="badgeText">#0A4C8F</color>
+    <color name="dividerSoft">#E3E3EA</color>
+    <color name="accentPeach">#FFE9CF</color>
+    <color name="shortcutBlueSurface">#E7F1FF</color>
+    <color name="shortcutBlueAccent">#4285F4</color>
+    <color name="shortcutGreenSurface">#E8F7EE</color>
+    <color name="shortcutGreenAccent">#33A163</color>
+    <color name="shortcutOrangeSurface">#FFF0E2</color>
+    <color name="shortcutOrangeAccent">#E98A2F</color>
+    <color name="shortcutPinkSurface">#FCECF4</color>
+    <color name="shortcutPinkAccent">#D75D9A</color>
+    <color name="shortcutPurpleSurface">#F1EEFF</color>
+    <color name="shortcutPurpleAccent">#7264D8</color>
+</resources>
